@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evenza - Event Planning Platform</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="theme-toggle">
+        <i class="fas fa-moon" id="theme-icon"></i>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Evenza</h1>
+                <p>Event Planners</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="pages/events.html">Events</a></li>
+                <li><a href="pages/about.html">About Us</a></li>
+                <li><a href="pages/contact.html">Contact</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <a href="pages/login.html" class="btn btn-outline">Login</a>
+                <a href="pages/register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Plan Your Perfect Event</h1>
+                <p>From college festivals to corporate conferences, we make your events memorable</p>
+                <a href="pages/events.html" class="btn btn-primary">Explore Events</a>
+            </div>
+            <div class="hero-image">
+                <img src="assets/images/hero-image (1).png" alt="Event Planning">
+            </div>
+        </section>
+
+        <section class="features">
+            <h2 class="section-title">Why Choose Evenza?</h2>
+            <div class="feature-cards">
+                <div class="feature-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>Easy Planning</h3>
+                    <p>Create and manage events with our intuitive platform</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-ticket-alt"></i>
+                    <h3>Digital Tickets</h3>
+                    <p>QR-coded e-tickets for seamless entry management</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Smart Analytics</h3>
+                    <p>AI-powered insights to improve your events</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="upcoming-events">
+            <h2 class="section-title">Upcoming Events</h2>
+            <div class="event-cards" id="featured-events">
+                <!-- Events will be loaded dynamically via JavaScript -->
+                <div class="event-card-placeholder">
+                    <p>Loading events...</p>
+                </div>
+            </div>
+            <div class="center-btn">
+                <a href="pages/events.html" class="btn btn-outline">View All Events</a>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="testimonial-slider" id="testimonial-slider">
+                <!-- Testimonials will be loaded dynamically -->
+                <div class="testimonial">
+                    <p>"Evenza made our college fest a huge success. The digital ticketing system was flawless!"</p>
+                    <div class="testimonial-author">
+                        <h4>Rahul Sharma</h4>
+                        <p>Cultural Secretary, ABC College</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for the latest events and offers</p>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Evenza</h2>
+                <p>Event Planners</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/events.html">Events</a></li>
+                    <li><a href="pages/about.html">About Us</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-envelope"></i> info@evenza.com</p>
+                <p><i class="fas fa-phone"></i> +91 8347435834<br>+91 9099990067</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Evenza Event Planners. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot-widget">
+        <div class="chatbot-header">
+            <h3>Event Assistant</h3>
+            <button id="close-chatbot"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages">
+            <div class="message bot-message">
+                <p>Hello! I'm your event planning assistant. How can I help you today?</p>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbot-input-field" placeholder="Type your question...">
+            <button id="send-message"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbot-toggle">
+        <i class="fas fa-comment-dots"></i>
+    </button>
+
+    <!-- JavaScript Files -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/chatbot.js"></script>
+</body>
+</html>
