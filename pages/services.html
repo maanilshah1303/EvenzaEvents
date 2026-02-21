@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services & Collaborations | Evenza</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="theme-toggle">
+        <i class="fas fa-moon" id="theme-icon"></i>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Evenza</h1>
+                <p>Event Planners</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Services & Collaborations</h1>
+                <p>Discover our comprehensive event services and trusted partners</p>
+            </div>
+        </section>
+
+        <section class="services-section">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-calendar-check"></i>
+                        <h3>Event Planning</h3>
+                        <p>Comprehensive event planning and management services for all types of events</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Venue Management</h3>
+                        <p>Selection and management of perfect venues for your events</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-camera"></i>
+                        <h3>Photography & Videography</h3>
+                        <p>Professional documentation of your events</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-music"></i>
+                        <h3>Entertainment</h3>
+                        <p>Curated entertainment solutions for all event types</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="vendor-search">
+            <div class="container">
+                <h2 class="section-title">Find Vendors</h2>
+                <div class="filter-controls">
+                    <div class="search-box">
+                        <input type="text" id="vendor-search" placeholder="Search vendors...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="filter-dropdowns">
+                        <select id="service-filter">
+                            <option value="">All Services</option>
+                            <option value="catering">Catering</option>
+                            <option value="decoration">Decoration</option>
+                            <option value="photography">Photography</option>
+                            <option value="entertainment">Entertainment</option>
+                            <option value="venue">Venue</option>
+                        </select>
+                        <select id="location-filter">
+                            <option value="">All Locations</option>
+                            <option value="mumbai">Mumbai</option>
+                            <option value="delhi">Delhi</option>
+                            <option value="bangalore">Bangalore</option>
+                            <option value="hyderabad">Hyderabad</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="vendors-grid" id="vendors-container">
+                    <!-- Example Vendor Cards -->
+                    <div class="vendor-card">
+                        <div class="vendor-image">
+                            <img src="../assets/images/vendor1.jpg" alt="Luxury Catering">
+                            <div class="vendor-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                        <div class="vendor-details">
+                            <span class="vendor-category">Catering</span>
+                            <h3>Royal Caterers</h3>
+                            <div class="vendor-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Mumbai</span>
+                                <span><i class="fas fa-certificate"></i> Premium Partner</span>
+                            </div>
+                            <p>Luxury catering services for all types of events with customized menus.</p>
+                            <a href="#" class="btn btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="affiliations">
+            <div class="container">
+                <h2 class="section-title">Our Affiliations</h2>
+                <div class="affiliations-grid">
+                    <div class="affiliation-card">
+                        <img src="../assets/images/partner1.png" alt="Partner 1">
+                        <h3>Event Planners Association</h3>
+                        <p>Certified member since 2018</p>
+                    </div>
+                    <div class="affiliation-card">
+                        <img src="../assets/images/partner2.png" alt="Partner 2">
+                        <h3>Hospitality Excellence</h3>
+                        <p>Gold Partner</p>
+                    </div>
+                    <div class="affiliation-card">
+                        <img src="../assets/images/partner3.png" alt="Partner 3">
+                        <h3>Wedding Planners Guild</h3>
+                        <p>Premium Member</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Evenza</h2>
+                <p>Event Planners</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-envelope"></i> support@evenza.com</p>
+                <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Evenza Event Planners. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot-widget">
+        <div class="chatbot-header">
+            <h3>Event Assistant</h3>
+            <button id="close-chatbot"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages"></div>
+        <div class="chatbot-input">
+            <input type="text" id="user-message" placeholder="Type your message...">
+            <button id="send-message"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/chatbot.js"></script>
+</body>
+</html>

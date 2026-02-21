@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Evenza Event Planners</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body data-theme="light">
+    <!-- Header/Navigation -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">
+                    <span class="text-primary">Evenza</span> Event Planners
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="organizer-dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="organizer-events.html">My Events</a></li>
+                        <li class="nav-item"><a class="nav-link" href="create-event.html">Create Event</a></li>
+                        <li class="nav-item"><a class="nav-link" href="organizer-registrations.html">Registrations</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+                                <i class="fas fa-user-circle"></i> <span id="organizer-name">Organizer</span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="profile.html">Profile</a></li>
+                                <li><a class="dropdown-item active" href="settings.html">Settings</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#" id="logout-btn">Logout</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <button id="theme-toggle" class="btn btn-sm btn-outline-primary">
+                                <i class="fas fa-moon"></i>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container py-5 mt-5">
+        <div class="row">
+            <!-- Settings Navigation -->
+            <div class="col-lg-3">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="nav flex-column nav-pills" id="settings-tab" role="tablist">
+                            <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#account-settings">Account Settings</button>
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#notification-settings">Notifications</button>
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#payment-settings">Payment Settings</button>
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#privacy-settings">Privacy & Security</button>
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#appearance-settings">Appearance</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings Content -->
+            <div class="col-lg-9">
+                <div class="tab-content">
+                    <!-- Account Settings -->
+                    <div class="tab-pane fade show active" id="account-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="mb-0">Account Settings</h5>
+                            </div>
+                            <div class="card-body">
+                                <form id="account-settings-form">
+                                    <div class="mb-3">
+                                        <label class="form-label">Email</label>
+                                        <input type="email" class="form-control" id="account-email" readonly>
+                                        <small class="text-muted">Contact support to change email address</small>
+                                    </div>
+                                    <div class="mb-4">
+                                        <label class="form-label">Username</label>
+                                        <input type="text" class="form-control" id="username">
+                                    </div>
+                                    <h6 class="mb-3">Change Password</h6>
+                                    <div class="mb-3">
+                                        <label class="form-label">Current Password</label>
+                                        <input type="password" class="form-control" id="current-password">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">New Password</label>
+                                        <input type="password" class="form-control" id="new-password">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Confirm New Password</label>
+                                        <input type="password" class="form-control" id="confirm-password">
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notification Settings -->
+                    <div class="tab-pane fade" id="notification-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="mb-0">Notification Settings</h5>
+                            </div>
+                            <div class="card-body">
+                                <form id="notification-settings-form">
+                                    <h6 class="mb-3">Email Notifications</h6>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="notify-new-registration">
+                                        <label class="form-check-label">New event registrations</label>
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="notify-event-reminder">
+                                        <label class="form-check-label">Event reminders</label>
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="notify-payment">
+                                        <label class="form-check-label">Payment notifications</label>
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="notify-marketing">
+                                        <label class="form-check-label">Marketing updates</label>
+                                    </div>
+                                    <h6 class="mb-3 mt-4">Push Notifications</h6>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="push-new-registration">
+                                        <label class="form-check-label">New event registrations</label>
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="push-event-reminder">
+                                        <label class="form-check-label">Event reminders</label>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Save Preferences</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Settings -->
+                    <div class="tab-pane fade" id="payment-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="mb-0">Payment Settings</h5>
+                            </div>
+                            <div class="card-body">
+                                <form id="payment-settings-form">
+                                    <h6 class="mb-3">Bank Account Details</h6>
+                                    <div class="mb-3">
+                                        <label class="form-label">Account Holder Name</label>
+                                        <input type="text" class="form-control" id="account-holder">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Bank Name</label>
+                                        <input type="text" class="form-control" id="bank-name">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Account Number</label>
+                                        <input type="text" class="form-control" id="account-number">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">IFSC Code</label>
+                                        <input type="text" class="form-control" id="ifsc-code">
+                                    </div>
+                                    <h6 class="mb-3 mt-4">UPI Details</h6>
+                                    <div class="mb-3">
+                                        <label class="form-label">UPI ID</label>
+                                        <input type="text" class="form-control" id="upi-id">
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Save Payment Details</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Privacy Settings -->
+                    <div class="tab-pane fade" id="privacy-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="mb-0">Privacy & Security</h5>
+                            </div>
+                            <div class="card-body">
+                                <form id="privacy-settings-form">
+                                    <h6 class="mb-3">Profile Privacy</h6>
+                                    <div class="mb-3">
+                                        <label class="form-label">Profile Visibility</label>
+                                        <select class="form-select" id="profile-visibility">
+                                            <option value="public">Public</option>
+                                            <option value="private">Private</option>
+                                            <option value="registered">Registered Users Only</option>
+                                        </select>
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="show-email">
+                                        <label class="form-check-label">Show email on public profile</label>
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="show-phone">
+                                        <label class="form-check-label">Show phone on public profile</label>
+                                    </div>
+                                    <h6 class="mb-3 mt-4">Security</h6>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="two-factor-auth">
+                                        <label class="form-check-label">Enable Two-Factor Authentication</label>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Login History</label>
+                                        <div class="table-responsive">
+                                            <table class="table table-sm">
+                                                <thead>
+                                                    <tr>
+                                                        <th>Date</th>
+                                                        <th>Device</th>
+                                                        <th>Location</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody id="login-history">
+                                                    <!-- Login history will be loaded here -->
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Save Privacy Settings</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Appearance Settings -->
+                    <div class="tab-pane fade" id="appearance-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="mb-0">Appearance</h5>
+                            </div>
+                            <div class="card-body">
+                                <form id="appearance-settings-form">
+                                    <div class="mb-3">
+                                        <label class="form-label">Theme</label>
+                                        <select class="form-select" id="theme-preference">
+                                            <option value="light">Light</option>
+                                            <option value="dark">Dark</option>
+                                            <option value="system">System Default</option>
+                                        </select>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Font Size</label>
+                                        <select class="form-select" id="font-size">
+                                            <option value="small">Small</option>
+                                            <option value="medium">Medium</option>
+                                            <option value="large">Large</option>
+                                        </select>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Save Appearance</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="../assets/js/settings.js"></script>
+</body>
+</html>
